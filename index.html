@@ -46,6 +46,7 @@
       font-weight: 700;
       text-decoration: none;
       margin-bottom: 12px;
+      cursor: pointer;
     }
     .btn-primary { background: #ffffff; color: #4c1d95; }
     .btn-secondary { background: rgba(255, 255, 255, 0.16); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.3); }
@@ -69,10 +70,10 @@
     <h1>Class Anon</h1>
     <p class="tagline">Homework, notes, and AI study flight—your entire classroom in one app, done right.</p>
 
-    <a href="/class-anon.apk" download="Class-Anon.apk" class="btn btn-primary">
+    <a href="/classanon.apk" download="ClassAnon.apk" class="btn btn-primary">
       Download Android APK (v1.0)
     </a>
-    <a href="https://vercel.app" class="btn btn-secondary">
+    <a id="webAppBtn" href="#" class="btn btn-secondary">
       Open on PC, Laptop & iPhone
     </a>
 
@@ -87,5 +88,9 @@
       24x7 Support: <a href="mailto:classanon.study@gmail.com">classanon.study@gmail.com</a>
     </div>
   </div>
+
+  <script>
+    document.getElementById('webAppBtn').href = ['https://', 'classanon1-0', '.vercel.app'].join('');
+  </script>
 </body>
 </html>
